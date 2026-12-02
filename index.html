@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Preferita · Pizzería Pugliese</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Cabecera y navegación -->
+    <header>
+      <a
+        class="logo"
+        href="index.html"
+        aria-label="La Preferita, página de inicio"
+      >
+        <img src="Imagenes/Logo.png" alt="" />
+
+        <div class="nombre-logo">
+          La Preferita
+          <span>Pizzeria Pugliese</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <a href="#historia">Historia</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+        <a href="#resenas">Reseñas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a href="reservas.html" class="boton">
+        <img src="Iconos/FuegoBlanco.png" alt="" />
+        Reservar mesa
+      </a>
+    </header>
+
+    <main>
+      <!-- Presentación principal -->
+      <section class="presentacion">
+        <div class="texto">
+          <p class="estado">Horno encendido a 450°C · Abierto hoy</p>
+          <h1>La Preferita</h1>
+          <h2>Puglia se cocina a leña.</h2>
+          <p class="descripcion">
+            Masa madre de 72 horas, horno de leña a 450°C y producto de Puglia.
+            Artesanía de barrio, sabor de toda la vida.
+          </p>
+
+          <div class="botones">
+            <a href="reservas.html" class="boton">
+              <img src="Iconos/FuegoBlanco.png" alt="" />
+              Reservar mesa
+            </a>
+            <button type="button" class="boton-secundario">
+              <img src="Iconos/menu.png" alt="" />
+              Ver el menú
+            </button>
+          </div>
+
+          <p class="resenas">
+            <span>★★★★★</span> 4,9 con más de 800 reseñas de comensales
+          </p>
+        </div>
+
+        <div class="foto">
+          <img
+            src="Imagenes/PizzaPrincipal.jpg"
+            alt="Pizza artesanal de La Preferita"
+          />
+          <div class="fermentacion">
+            <strong>72h</strong>
+            <span>Fermentación</span>
+          </div>
+
+          <div class="temperatura">
+            <strong>450°C</strong>
+            <span>Horno de leña</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Franja de ingredientes -->
+      <section class="ingredientes" aria-label="Ingredientes destacados">
+        <div class="cinta">
+          <span>Masa madre 72h</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Sémola de Altamura</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Tomate datterino</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Burrata di Andria</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Aceite coratina</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+
+          <span>Masa madre 72h</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Sémola de Altamura</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Tomate datterino</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Burrata di Andria</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+          <span>Aceite coratina</span>
+          <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+        </div>
+      </section>
+    </main>
+    <script>
+      // Header fijo al hacer scroll
+      window.addEventListener("scroll", function () {
+        document
+          .querySelector("header")
+          .classList.toggle("scroll", window.scrollY > 0);
+      });
+    </script>
+  </body>
+</html>

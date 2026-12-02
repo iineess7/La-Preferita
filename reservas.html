@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservas · La Preferita</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Cabecera y navegación -->
+    <header>
+      <a
+        class="logo"
+        href="index.html"
+        aria-label="La Preferita, página de inicio"
+      >
+        <img src="Imagenes/Logo.png" alt="" />
+
+        <div class="nombre-logo">
+          La Preferita
+          <span>Pizzeria Pugliese</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <a href="index.html#historia">Historia</a>
+        <a href="index.html#menu">Menú</a>
+        <a href="index.html#galeria">Galería</a>
+        <a href="index.html#resenas">Reseñas</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+
+      <a href="reservas.html" class="boton" aria-current="page">
+        <img src="Iconos/FuegoBlanco.png" alt="" />
+        Reservar mesa
+      </a>
+    </header>
+
+    <main>
+      <section class="reservas" aria-labelledby="titulo-reservas">
+        <div class="texto-reservas">
+          <p class="subtitulo">———— RESERVAS</p>
+
+          <h1 id="titulo-reservas">
+            Guarda tu sitio <span>cerca del fuego.</span>
+          </h1>
+
+          <p class="descripcion-reservas">
+            Reservar en La Preferita tarda menos que hornear una pizza: nombre,
+            día y hora. La mesa queda retenida 15 minutos.
+          </p>
+
+          <div class="consejo">
+            <h2>
+              <img src="Iconos/FuegoNaranja.png" alt="" aria-hidden="true" />
+              Consejo de la casa
+            </h2>
+            <p>
+              Las mesas de las 21:00 del fin de semana vuelan. Si tienes una
+              cena importante, prueba a la primera hora de la noche, sobre las
+              20:00 el horno está en su mejor momento.
+            </p>
+          </div>
+        </div>
+
+        <form class="formulario" autocomplete="on">
+          <div class="campos">
+            <div class="campo">
+              <label for="nombre">Nombre *</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                autocomplete="name"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono *</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                autocomplete="tel"
+                placeholder="+34 600 000 000"
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="email">Email (opcional)</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="tu@gmail.com"
+              />
+            </div>
+
+            <div class="campo">
+              <label for="comensales">Comensales</label>
+              <select id="comensales" name="comensales">
+                <option value="1">1 persona</option>
+                <option value="2" selected>2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5">5 personas</option>
+                <option value="6">6 personas</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="dia">Día *</label>
+            <input type="date" id="dia" name="dia" required />
+          </div>
+
+          <fieldset class="seleccion-hora">
+            <legend>Hora *</legend>
+
+            <div class="horas">
+              <label>
+                <input type="radio" name="hora" value="13:00" required />
+                <span>13:00</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="13:30" />
+                <span>13:30</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="14:00" />
+                <span>14:00</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="14:30" />
+                <span>14:30</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="15:00" />
+                <span>15:00</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="20:00" />
+                <span>20:00</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="20:30" />
+                <span>20:30</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="21:00" />
+                <span>21:00</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="21:30" />
+                <span>21:30</span>
+              </label>
+
+              <label>
+                <input type="radio" name="hora" value="22:00" />
+                <span>22:00</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="observaciones">¿Algo que debamos saber?</label>
+            <textarea
+              id="observaciones"
+              name="observaciones"
+              placeholder="Trona para bebé, alergias, celebración..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="boton">
+            <img src="Iconos/confirmar-calendario.png" alt="" />
+            Confirmar reserva
+          </button>
+
+          <p class="confirmacion">
+            Confirmación directa por pantalla. También puedes reservar por
+            teléfono.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Parte del footer -->
+    <footer class="pie">
+      <div class="pie-contenido">
+        <div class="pie-marca">
+          <a
+            class="pie-logo"
+            href="index.html"
+            aria-label="La Preferita, página de inicio"
+          >
+            <img src="Imagenes/Logo.png" alt="" />
+
+            <span class="pie-nombre">
+              La Preferita
+              <small>Pizzeria Pugliese</small>
+            </span>
+          </a>
+
+          <p>
+            Masa madre de 72 horas, horno de leña y producto de Puglia. Hecho
+            con fuego lento y sobremesas largas.
+          </p>
+        </div>
+
+        <div class="pie-enlaces">
+          <h2>LA CARTA RÁPIDA</h2>
+
+          <nav aria-label="Enlaces del pie de página">
+            <a href="index.html#historia">Historia</a>
+            <a href="index.html#menu">Menú de pizzas</a>
+            <a href="index.html#galeria">Galería</a>
+            <a href="reservas.html">Reservar mesa</a>
+            <a href="index.html#contacto">Contacto</a>
+          </nav>
+        </div>
+
+        <div class="pie-club">
+          <h2>CLUB DEL HORNO</h2>
+
+          <p>
+            Una vez al mes: pizzas secretas, combinaciones y primeras rondas de
+            nuevas masas.
+          </p>
+
+          <form class="form-club" action="#" method="post">
+            <label class="oculto" for="email-club">Correo electrónico</label>
+
+            <input
+              type="email"
+              id="email-club"
+              name="email"
+              placeholder="tu@email.com"
+              autocomplete="email"
+              required
+            />
+
+            <button type="submit">Apuntarme</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Header fijo al hacer scroll
+      window.addEventListener("scroll", function () {
+        document
+          .querySelector("header")
+          .classList.toggle("scroll", window.scrollY > 0);
+      });
+    </script>
+  </body>
+</html>
