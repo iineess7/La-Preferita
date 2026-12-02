@@ -111,9 +111,9 @@ Actualmente, el proyecto se encuentra en desarrollo.
 - [ ] Adaptación responsive completa.
 - [ ] Integración de las reservas con backend.
 
-## 👩‍💻 Autora
+## 👩‍💻 Autores
 
-**Inés Trescolí Cerdà**
+**Inés Trescolí Cerdà y Daniele Celino** 
 
 ---
 
