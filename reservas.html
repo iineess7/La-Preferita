@@ -22,7 +22,7 @@
         </div>
       </a>
 
-      <nav aria-label="Navegación principal">
+      <nav class="nav" aria-label="Navegación principal">
         <a href="index.html#historia">Historia</a>
         <a href="index.html#menu">Menú</a>
         <a href="index.html#galeria">Galería</a>
@@ -30,10 +30,51 @@
         <a href="index.html#contacto">Contacto</a>
       </nav>
 
-      <a href="reservas.html" class="boton" aria-current="page">
-        <img src="Iconos/FuegoBlanco.png" alt="" />
-        Reservar mesa
-      </a>
+      <div class="act">
+        <a href="reservas.html" class="boton" aria-current="page">
+          <img src="Iconos/FuegoBlanco.png" alt="" />
+          <span>Reservar mesa</span>
+        </a>
+
+        <input class="check" id="m" type="checkbox" />
+        <div class="menu">
+          <label class="menubtn" for="m" aria-label="Abrir o cerrar menú">
+            <img class="imenu" src="Iconos/3rayas.png" alt="" />
+            <img class="iclose" src="Iconos/X.png" alt="" />
+          </label>
+
+          <div class="movil">
+            <div class="panel">
+              <div class="mcab">
+                <a
+                  class="mlogo"
+                  href="index.html"
+                  aria-label="La Preferita, página de inicio"
+                >
+                  <img src="Imagenes/Logo.png" alt="" />
+                  <span>
+                    La Preferita
+                    <small>Pizzeria Pugliese</small>
+                  </span>
+                </a>
+              </div>
+
+              <nav class="mnav" aria-label="Navegación móvil">
+                <a href="index.html#historia">Historia</a>
+                <a href="index.html#menu">Menú</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="index.html#contacto">Contacto</a>
+                <a class="mres" href="reservas.html" aria-current="page">
+                  Reservar mesa
+                </a>
+              </nav>
+
+              <p class="mfirma">HORNO DE LEÑA · MASA MADRE 72H</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </header>
 
     <main>
@@ -256,6 +297,7 @@
         </div>
       </div>
     </footer>
+
     <script>
       // Header fijo al hacer scroll
       window.addEventListener("scroll", function () {

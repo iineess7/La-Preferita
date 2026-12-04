@@ -7,7 +7,7 @@
 
 body {
   margin: 0;
-  overflow-x: clip;
+  overflow-x: hidden;
   background-color: #fff8f3;
   color: #261f1a;
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -74,8 +74,19 @@ nav {
   gap: 30px;
 }
 
+.nav {
+  margin: 0 20px;
+}
+
 nav a:hover {
   color: #c75d36;
+}
+
+.act {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 10px;
 }
 
 /* Botones */
@@ -121,6 +132,106 @@ nav a:hover {
 .boton-secundario:hover {
   background-color: #000000a5;
   color: #fff;
+}
+
+.menubtn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #d9d2c7;
+  border-radius: 50%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.menubtn img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.check {
+  display: none;
+}
+
+/* Menú móvil lateral */
+.movil {
+  display: none;
+}
+
+.menu {
+  display: none;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100%;
+  padding: 24px 20px;
+  background-color: #211c19;
+  color: #fff8f3;
+}
+
+.mcab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.mlogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.mlogo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.mlogo small {
+  display: block;
+  margin-top: 6px;
+  color: #c75d36;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.mnav {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 40px;
+}
+
+.mnav a {
+  padding: 14px 0;
+  border-bottom: 1px solid #ffffff12;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+}
+
+.mnav a:hover {
+  color: #e8a87c;
+}
+
+.mfirma {
+  margin: auto 0 8px;
+  color: #697577;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
 }
 
 /* Main */
@@ -190,6 +301,11 @@ main {
   align-items: center;
   gap: 15px;
   margin-top: 25px;
+}
+
+.resenas span {
+  color: #c75d36;
+  letter-spacing: 2px;
 }
 
 /* Main: imagen principal */
@@ -332,7 +448,6 @@ main {
 }
 
 .reservas h1 {
-  font-family: "Cormorant Garamond", serif;
   margin: 0;
   font-size: 52px;
   font-style: normal;
@@ -508,6 +623,8 @@ main {
 
 /* Footer */
 .pie {
+  width: 100%;
+  overflow: hidden;
   margin-top: 60px;
   padding: 45px 25px;
   background-color: #211c19;
@@ -519,7 +636,12 @@ main {
   grid-template-columns: 1.5fr 1fr 1.5fr;
   gap: 60px;
   max-width: 1200px;
+  width: 100%;
   margin: 0 auto;
+}
+
+.pie-contenido > div {
+  min-width: 0;
 }
 
 /* Footer: logo y descripción */
@@ -551,7 +673,6 @@ main {
 
 .pie-marca p,
 .pie-club p {
-  font-family: "Plus Jakarta Sans", sans-serif;
   max-width: 430px;
   color: #a39d93;
   font-size: 18px;
@@ -596,12 +717,15 @@ main {
 
 .form-club {
   display: flex;
+  width: 100%;
+  min-width: 0;
   gap: 16px;
 }
 
 .form-club input {
   min-width: 0;
-  flex: 1;
+  width: 0;
+  flex: 1 1 auto;
   padding: 14px 25px;
   border: 1px solid #a39d93;
   border-radius: 30px;
@@ -615,6 +739,8 @@ main {
 }
 
 .form-club button {
+  min-width: 0;
+  flex: 0 1 auto;
   padding: 14px 30px;
   border: 1px solid #c75d36;
   border-radius: 30px;
@@ -622,6 +748,7 @@ main {
   color: white;
   font: inherit;
   font-weight: 600;
+  white-space: nowrap;
   cursor: pointer;
 }
 
@@ -639,14 +766,330 @@ main {
   overflow: hidden;
   white-space: nowrap;
   border: 0;
+  clip: rect(0 0 0 0);
+}
+
+/* Cabecera y menú en tablet y móvil */
+@media (max-width: 900px) {
+  header,
+  header.scroll {
+    top: 0;
+    width: 100%;
+    max-width: none;
+    padding: 10px 16px;
+    border-radius: 0 0 24px 24px;
+  }
+
+  header.scroll {
+    border-color: #e8dfd5;
+  }
+
+  .logo {
+    flex: 1;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .logo img {
+    width: 54px;
+    height: 52px;
+  }
+
+  .nombre-logo {
+    overflow: hidden;
+    font-size: 21px;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  .nombre-logo span {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .act {
+    gap: 7px;
+  }
+
+  .act > .boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 0;
+    gap: 0;
+  }
+
+  .act > .boton span {
+    display: none;
+  }
+
+  .act > .boton img {
+    display: block;
+    width: 28px;
+    height: 28px;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .menubtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d9d2c7;
+    background-color: transparent;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    gap: 0;
+  }
+
+  .menubtn img {
+    display: block;
+    width: 28px;
+    height: 28px;
+  }
+
+  .menubtn .iclose {
+    display: none;
+  }
+
+  .check:checked + .menu > .menubtn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 30;
+  }
+
+  .check:checked + .menu .imenu {
+    display: none;
+  }
+
+  .check:checked + .menu .iclose {
+    display: block;
+  }
+
+  .movil {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: none;
+    background-color: #211c19;
+  }
+
+  .check:checked + .menu .movil {
+    display: block;
+  }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .presentacion {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    padding: 60px 20px;
+  }
+
+  .presentacion h1 {
+    font-size: 72px;
+  }
+
+  .presentacion h2 {
+    font-size: 44px;
+  }
+
+  .foto > img {
+    height: 517px;
+    object-fit: cover;
+  }
+
+  .reservas {
+    gap: 30px;
+    padding: 50px 20px;
+  }
+
+  .formulario {
+    padding: 26px;
+  }
+
+  .pie-contenido {
+    gap: 30px;
+  }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+  .presentacion {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 180px 16px 30px;
+  }
+
+  .estado {
+    max-width: 100%;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .presentacion h1 {
+    font-size: 64px;
+  }
+
+  .presentacion h2 {
+    font-size: 40px;
+    line-height: 1.05;
+  }
+
+  .descripcion {
+    margin: 18px 0 0;
+    font-size: 21px;
+  }
+
+  .botones {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 22px;
+  }
+
+  .botones .boton,
+  .botones .boton-secundario {
+    width: 260px;
+    flex: 0 0 auto;
+  }
+
+  .foto > img {
+    width: 100%;
+    height: 517px;
+    object-fit: cover;
+  }
+
+  .fermentacion,
+  .temperatura {
+    padding: 12px 17px;
+  }
+
+  .fermentacion {
+    top: 70px;
+    left: 0;
+  }
+
+  .temperatura {
+    right: 0;
+    bottom: 22px;
+  }
+
+  .fermentacion strong,
+  .temperatura strong {
+    font-size: 21px;
+  }
+
+  .fermentacion span,
+  .temperatura span {
+    font-size: 10px;
+  }
+
+  .ingredientes {
+    width: calc(100% + 24px);
+    margin-top: 22px;
+    margin-left: -12px;
+    padding: 18px 15px;
+  }
+
+  .cinta {
+    gap: 32px;
+    padding-right: 32px;
+  }
+
+  .ingredientes span {
+    font-size: 21px;
+  }
+
+  .reservas {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 42px 16px 30px;
+  }
+
+  .reservas h1 {
+    font-size: 40px;
+    line-height: 1.05;
+  }
+
+  .descripcion-reservas {
+    margin-top: 20px;
+    font-size: 16px;
+  }
+
+  .consejo {
+    margin-top: 28px;
+    padding: 22px 30px;
+  }
+
+  .formulario {
+    gap: 20px;
+    padding: 24px 20px;
+    border-radius: 24px;
+  }
+
+  .campos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 24px;
+  }
+
+  .horas {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .horas span {
+    padding: 8px 4px;
+    font-size: 13px;
+  }
+
+  .pie {
+    margin-top: 35px;
+    padding: 36px 18px;
+  }
+
+  .pie-contenido {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .pie-marca p,
+  .pie-club p {
+    font-size: 16px;
+  }
+
+  .pie-marca p {
+    margin-top: 28px;
+  }
+
+  .pie h2 {
+    margin-bottom: 20px;
+  }
+
+  .form-club {
+    flex-direction: row;
+    gap: 16px;
+  }
+
+  .form-club button {
+    padding-inline: 16px;
+  }
 }
 
 /* Animación de la cinta */
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   .cinta {
     animation: none;
   }
