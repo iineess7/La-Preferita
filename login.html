@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión · La Preferita</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Cabecera y navegación -->
+    <header>
+      <a
+        class="logo"
+        href="index.html"
+        aria-label="La Preferita, página de inicio"
+      >
+        <img src="Imagenes/Logo.png" alt="">
+
+        <div class="nombre-logo">
+          La Preferita
+          <span>Pizzeria Pugliese</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html#historia">Historia</a>
+        <a href="index.html#menu">Menú</a>
+        <a href="index.html#galeria">Galería</a>
+        <a href="index.html#resenas">Reseñas</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="act">
+        <a href="reservas.html" class="boton" aria-label="Reservar mesa">
+          <img src="Iconos/FuegoBlanco.png" alt="">
+          <span>Reservar mesa</span>
+        </a>
+
+        <a
+          href="login.html"
+          class="boton-login"
+          aria-label="Iniciar sesión"
+          aria-current="page"
+        >
+          <img src="Iconos/UsuarioBlanco.png" alt="">
+          <span>Iniciar sesión</span>
+        </a>
+
+        <input class="check" id="m" type="checkbox" aria-label="Abrir o cerrar menú">
+        <div class="menu">
+          <label class="menubtn" for="m">
+            <img class="imenu" src="Iconos/3rayas.png" alt="">
+            <img class="iclose" src="Iconos/X.png" alt="">
+          </label>
+
+          <div class="movil">
+            <div class="panel">
+              <div class="mcab">
+                <a
+                  class="mlogo"
+                  href="index.html"
+                  aria-label="La Preferita, página de inicio"
+                >
+                  <img src="Imagenes/Logo.png" alt="">
+                  <span>
+                    La Preferita
+                    <small>Pizzeria Pugliese</small>
+                  </span>
+                </a>
+              </div>
+
+              <nav class="mnav" aria-label="Navegación móvil">
+                <a href="index.html#historia">Historia</a>
+                <a href="index.html#menu">Menú</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="index.html#contacto">Contacto</a>
+                <a href="login.html" aria-current="page">Iniciar sesión</a>
+                <a class="mres" href="reservas.html"> Reservar mesa </a>
+              </nav>
+
+              <p class="mfirma">HORNO DE LEÑA · MASA MADRE 72H</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="login" aria-labelledby="titulo-login">
+        <form
+          class="formulario formulario-login"
+          method="POST"
+          autocomplete="on"
+        >
+          <div class="login-cabecera">
+            <img src="Imagenes/Logo.png" alt="">
+            <p class="subtitulo">CLUB DEL HORNO</p>
+            <h1 id="titulo-login">Bienvenido <span>de nuevo.</span></h1>
+            <p>Accede a tu cuenta de La Preferita.</p>
+          </div>
+          <div class="campo">
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="tu@gmail.com"
+              autocomplete="username"
+              required>
+          </div>
+          <div class="campo">
+            <label for="contrasena">Contraseña *</label>
+            <input
+              type="password"
+              id="contrasena"
+              name="contrasena"
+              placeholder="Tu contraseña"
+              autocomplete="current-password"
+              minlength="8"
+              maxlength="30"
+              title="Mínimo 8 caracteres."
+              aria-describedby="ayuda-contrasena"
+              required>
+            <small id="ayuda-contrasena">Mínimo 8 caracteres.</small>
+          </div>
+          <div class="privacidad">
+            <input type="checkbox" id="privacidad" name="privacidad" required>
+            <label for="privacidad">Acepto la política de privacidad *</label>
+          </div>
+
+          <button type="submit" class="boton">Iniciar sesión</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Parte del footer -->
+    <footer class="pie">
+      <div class="pie-contenido">
+        <div class="pie-marca">
+          <a
+            class="pie-logo"
+            href="index.html"
+            aria-label="La Preferita, página de inicio"
+          >
+            <img src="Imagenes/Logo.png" alt="">
+
+            <span class="pie-nombre">
+              La Preferita
+              <small>Pizzeria Pugliese</small>
+            </span>
+          </a>
+
+          <p>
+            Masa madre de 72 horas, horno de leña y producto de Puglia. Hecho
+            con fuego lento y sobremesas largas.
+          </p>
+        </div>
+
+        <div class="pie-enlaces">
+          <h2>LA CARTA RÁPIDA</h2>
+
+          <nav aria-label="Enlaces del pie de página">
+            <a href="index.html#historia">Historia</a>
+            <a href="index.html#menu">Menú de pizzas</a>
+            <a href="index.html#galeria">Galería</a>
+            <a href="reservas.html">Reservar mesa</a>
+            <a href="index.html#contacto">Contacto</a>
+            <a href="login.html" aria-current="page">Iniciar sesión</a>
+          </nav>
+        </div>
+
+        <div class="pie-club">
+          <h2>CLUB DEL HORNO</h2>
+
+          <p>
+            Una vez al mes: pizzas secretas, combinaciones y primeras rondas de
+            nuevas masas.
+          </p>
+
+          <form class="form-club" action="#" method="post">
+            <label class="oculto" for="email-club">Correo electrónico</label>
+
+            <input
+              type="email"
+              id="email-club"
+              name="email"
+              placeholder="tu@email.com"
+              autocomplete="email"
+              required>
+
+            <button type="submit">Apuntarme</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Header fijo al hacer scroll
+      window.addEventListener("scroll", function () {
+        document
+          .querySelector("header")
+          .classList.toggle("scroll", window.scrollY > 0);
+      });
+    </script>
+  </body>
+</html>

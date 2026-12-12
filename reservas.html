@@ -31,14 +31,29 @@
       </nav>
 
       <div class="act">
-        <a href="reservas.html" class="boton" aria-current="page">
+        <a
+          href="reservas.html"
+          class="boton"
+          aria-current="page"
+          aria-label="Reservar mesa"
+        >
           <img src="Iconos/FuegoBlanco.png" alt="" />
           <span>Reservar mesa</span>
         </a>
 
-        <input class="check" id="m" type="checkbox" />
+        <a href="login.html" class="boton-login" aria-label="Iniciar sesión">
+          <img src="Iconos/UsuarioBlanco.png" alt="" />
+          <span>Iniciar sesión</span>
+        </a>
+
+        <input
+          class="check"
+          id="m"
+          type="checkbox"
+          aria-label="Abrir o cerrar menú"
+        />
         <div class="menu">
-          <label class="menubtn" for="m" aria-label="Abrir o cerrar menú">
+          <label class="menubtn" for="m">
             <img class="imenu" src="Iconos/3rayas.png" alt="" />
             <img class="iclose" src="Iconos/X.png" alt="" />
           </label>
@@ -65,6 +80,7 @@
                 <a href="index.html#galeria">Galería</a>
                 <a href="index.html#resenas">Reseñas</a>
                 <a href="index.html#contacto">Contacto</a>
+                <a href="login.html">Iniciar sesión</a>
                 <a class="mres" href="reservas.html" aria-current="page">
                   Reservar mesa
                 </a>
@@ -104,7 +120,7 @@
           </div>
         </div>
 
-        <form class="formulario" autocomplete="on">
+        <form class="formulario" autocomplete="on" method="POST">
           <div class="campos">
             <div class="campo">
               <label for="nombre">Nombre *</label>
@@ -114,6 +130,8 @@
                 name="nombre"
                 autocomplete="name"
                 placeholder="Tu nombre"
+                minlength="3"
+                maxlength="50"
                 required
               />
             </div>
@@ -125,19 +143,24 @@
                 id="telefono"
                 name="telefono"
                 autocomplete="tel"
-                placeholder="+34 600 000 000"
+                placeholder="600000000"
+                pattern="[0-9]{9}"
+                title="Introduce 9 dígitos sin espacios"
+                aria-describedby="ayuda-telefono"
                 required
               />
+              <small id="ayuda-telefono">9 dígitos sin espacios.</small>
             </div>
 
             <div class="campo">
-              <label for="email">Email (opcional)</label>
+              <label for="email">Email *</label>
               <input
                 type="email"
                 id="email"
                 name="email"
                 autocomplete="email"
                 placeholder="tu@gmail.com"
+                required
               />
             </div>
 
@@ -163,53 +186,59 @@
             <legend>Hora *</legend>
 
             <div class="horas">
-              <label>
-                <input type="radio" name="hora" value="13:00" required />
+              <label for="hora1300">
+                <input
+                  type="radio"
+                  id="hora1300"
+                  name="hora"
+                  value="13:00"
+                  required
+                />
                 <span>13:00</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="13:30" />
+              <label for="hora1330">
+                <input type="radio" id="hora1330" name="hora" value="13:30" />
                 <span>13:30</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="14:00" />
+              <label for="hora1400">
+                <input type="radio" id="hora1400" name="hora" value="14:00" />
                 <span>14:00</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="14:30" />
+              <label for="hora1430">
+                <input type="radio" id="hora1430" name="hora" value="14:30" />
                 <span>14:30</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="15:00" />
+              <label for="hora1500">
+                <input type="radio" id="hora1500" name="hora" value="15:00" />
                 <span>15:00</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="20:00" />
+              <label for="hora2000">
+                <input type="radio" id="hora2000" name="hora" value="20:00" />
                 <span>20:00</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="20:30" />
+              <label for="hora2030">
+                <input type="radio" id="hora2030" name="hora" value="20:30" />
                 <span>20:30</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="21:00" />
+              <label for="hora2100">
+                <input type="radio" id="hora2100" name="hora" value="21:00" />
                 <span>21:00</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="21:30" />
+              <label for="hora2130">
+                <input type="radio" id="hora2130" name="hora" value="21:30" />
                 <span>21:30</span>
               </label>
 
-              <label>
-                <input type="radio" name="hora" value="22:00" />
+              <label for="hora2200">
+                <input type="radio" id="hora2200" name="hora" value="22:00" />
                 <span>22:00</span>
               </label>
             </div>
@@ -220,8 +249,14 @@
             <textarea
               id="observaciones"
               name="observaciones"
+              maxlength="500"
               placeholder="Trona para bebé, alergias, celebración..."
             ></textarea>
+          </div>
+
+          <div class="privacidad">
+            <input type="checkbox" id="privacidad" name="privacidad" required />
+            <label for="privacidad">Acepto la política de privacidad *</label>
           </div>
 
           <button type="submit" class="boton">
@@ -269,6 +304,7 @@
             <a href="index.html#galeria">Galería</a>
             <a href="reservas.html">Reservar mesa</a>
             <a href="index.html#contacto">Contacto</a>
+            <a href="login.html">Iniciar sesión</a>
           </nav>
         </div>
 
