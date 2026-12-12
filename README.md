@@ -1,80 +1,111 @@
-# 🍕 La Preferita — Pizzeria Pugliese
+<div align="center">
 
-> Puglia se cocina a leña.
+<img src="Imagenes/Logo.png" alt="Logotipo de La Preferita" width="150">
+
+# La Preferita
+
+### *Puglia se cocina a leña.*
+
+**PIZZERIA PUGLIESE · PROYECTO WEB**
+
+<br>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Estado](https://img.shields.io/badge/Estado-En_desarrollo-C75D36?style=for-the-badge)
+![Responsive](https://img.shields.io/badge/RESPONSIVE-0F766E?style=for-the-badge)
+![Estado](https://img.shields.io/badge/EN_DESARROLLO-6B7280?style=for-the-badge)
 
-## 📖 Sobre el proyecto
+</div>
 
-**La Preferita** es un proyecto de diseño y desarrollo web para una pizzería artesanal inspirada en la gastronomía de Puglia, Italia.
+<br>
 
-El objetivo es crear una experiencia digital atractiva, intuitiva y elegante que transmita la esencia de la cocina italiana tradicional, combinando una estética artesanal con un diseño web contemporáneo.
+## 🧑‍💻 El proyecto
 
-El proyecto está desarrollado desde cero con HTML5 y CSS3, sin frameworks externos.
+**La Preferita** es la web de una pizzería pugliese ficticia, creada para la asignatura de **Diseño de Interfaces**. Recorre todo el proceso: del prototipo en Penpot y el manual de estilos al código final en HTML y CSS, sin frameworks.
 
-## ✨ Características principales
+El objetivo es sencillo: que el visitante conozca el local, descubra la carta y llegue en pocos pasos a lo más importante, **reservar mesa**.
 
-- Diseño visual inspirado en la gastronomía italiana.
-- Página de inicio con presentación del restaurante.
-- Página independiente de reservas.
-- Cabecera con efecto visual al hacer scroll.
-- Menú lateral para móvil y tablet realizado únicamente con HTML y CSS.
-- Cinta animada de ingredientes mediante CSS.
-- Formulario con validación nativa de HTML5.
-- Selección personalizada de horarios y comensales.
-- Diseño responsive para ordenador, tablet y móvil.
-- Uso de CSS Grid y Flexbox.
-- Tipografías personalizadas e identidad visual propia.
-- Elementos de accesibilidad mediante textos alternativos, etiquetas y navegación semántica.
+<br>
 
-## 🖥️ Páginas
+## ✨ Lo que incluye
 
-### Inicio — `index.html`
+<table>
+  <tr>
+    <td width="33%" valign="top">
 
-Presentación de la pizzería, su filosofía gastronómica y sus ingredientes, acompañada de una composición visual que destaca la elaboración artesanal de sus pizzas.
+### 🏠 Inicio
+Presentación del local, datos del horno y cinta animada de ingredientes.
 
-### Reservas — `reservas.html`
+</td>
+    <td width="33%" valign="top">
 
-Interfaz para seleccionar la fecha, la hora y el número de comensales, además de introducir los datos de contacto y observaciones adicionales.
+### 🍕 Menú
+Carta de pizzas con tarjetas, precios y filtros por categoría.
 
-Incluye también un pie de página con enlaces de navegación y un formulario de suscripción al Club del Horno.
+</td>
+    <td width="33%" valign="top">
 
-## 🛠️ Tecnologías utilizadas
+### 📅 Reservas
+Formulario con validación, selector de horas y número de comensales.
 
-| Tecnología | Aplicación |
-|------------|------------|
-| HTML5 | Estructura semántica y formularios |
-| CSS3 | Diseño, estilos, responsive y animaciones |
-| CSS Grid | Distribución de contenidos |
-| Flexbox | Alineación y organización de elementos |
-| JavaScript | Únicamente el efecto dinámico de la cabecera al hacer scroll |
-| Google Fonts | Identidad tipográfica |
+</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
 
-El menú móvil no utiliza JavaScript: se controla con un `input` de tipo checkbox, un `label` y selectores CSS.
+### 🔐 Club del Horno
+Inicio de sesión y suscripción mensual con novedades y pizzas secretas.
+
+</td>
+    <td width="33%" valign="top">
+
+### 📱 Responsive
+Adaptada a ordenador, tablet y móvil, con menú lateral sin JavaScript.
+
+</td>
+    <td width="33%" valign="top">
+
+### 👌 Accesible
+Buen contraste, jerarquía semántica, etiquetas y animaciones desactivables.
+
+</td>
+  </tr>
+</table>
+
+<br>
 
 ## 🎨 Identidad visual
 
-La estética del proyecto combina colores cálidos, tipografías elegantes y elementos gráficos inspirados en la tradición italiana.
+<div align="center">
 
-### Paleta de colores
+![](https://img.shields.io/badge/CREMA-FFF8F3?style=for-the-badge&labelColor=FFF8F3&color=FFF8F3)
+![](https://img.shields.io/badge/TERRACOTA-C75D36?style=for-the-badge)
+![](https://img.shields.io/badge/MARRÓN-261F1A?style=for-the-badge)
+![](https://img.shields.io/badge/OLIVA-576C32?style=for-the-badge)
+![](https://img.shields.io/badge/GRIS-70665B?style=for-the-badge)
 
-| Color | Código HEX |
-|-------|------------|
-| Crema | `#FFF8F3` |
-| Terracota | `#C75D36` |
-| Marrón oscuro | `#261F1A` |
-| Verde oliva | `#576C32` |
-| Beige | `#F3EEE8` |
+`#FFF8F3` · `#C75D36` · `#261F1A` · `#576C32` · `#70665B`
 
-### Tipografías
+**Cormorant Garamond** · **Plus Jakarta Sans** · **JetBrains Mono** · **Caveat**
 
-- **Cormorant Garamond** — Títulos y textos destacados.
-- **Plus Jakarta Sans** — Textos generales e interfaz.
-- **JetBrains Mono** — Etiquetas y detalles.
-- **Caveat** — Elementos de estilo manuscrito.
+</div>
+
+El manual de estilos completo está en la carpeta [`Guías y Diseños`](Gu%C3%ADas%20y%20Dise%C3%B1os/).
+
+<br>
+
+## 🚀 Cómo verlo
+
+No necesita instalación ni servidor.
+
+```bash
+git clone <URL-DEL-REPOSITORIO>
+```
+
+Abre `index.html` en tu navegador. Las fuentes se cargan desde Google Fonts, así que hace falta conexión a internet.
+
+<br>
 
 ## 📂 Estructura del proyecto
 
@@ -82,44 +113,31 @@ La estética del proyecto combina colores cálidos, tipografías elegantes y ele
 La-Preferita/
 ├── index.html
 ├── reservas.html
+├── login.html
 ├── style.css
 ├── Guías y Diseños/
 ├── Imagenes/
 └── Iconos/
 ```
 
-## 🚀 Cómo ejecutar el proyecto
-
-No requiere instalar dependencias ni configurar un servidor.
-
-1. Descarga o clona el repositorio.
-2. Abre el archivo `index.html` en el navegador.
-3. Explora la página de inicio y la página de reservas.
+<br>
 
 ## 📌 Estado del proyecto
 
-Actualmente, el proyecto contiene las páginas solicitadas y su adaptación responsive.
-
-- [x] Diseño de la página de inicio.
-- [x] Identidad visual.
-- [x] Navegación entre páginas.
-- [x] Interfaz del formulario de reservas.
-- [x] Menú lateral responsive para móvil y tablet.
-- [x] Adaptación responsive para ordenador, tablet y móvil.
-- [x] Animaciones CSS.
-- [ ] Sección independiente de historia.
-- [ ] Carta independiente de pizzas.
-- [ ] Galería independiente de imágenes.
-- [ ] Sección independiente de reseñas.
-- [ ] Sección independiente de contacto.
-- [ ] Integración de las reservas con backend.
-
-## 👩‍💻 Autores
-
-**Inés Trescolí Cerdà y Daniele Celino**
+- [x] Identidad visual y manual de estilos
+- [x] Diseño en Penpot: inicio, menú, reservas y pie de página
+- [x] Código: inicio, reservas e inicio de sesión
+- [x] Menú responsive para móvil y tablet
+- [ ] Código de la carta de pizzas con filtros
+- [ ] Secciones de historia, galería, reseñas y contacto
+- [ ] Conexión de los formularios con un backend
 
 ---
 
-<p align="center">
-  <i>Hecho con código, creatividad y mucho sabor italiano.</i>
-</p>
+<div align="center">
+
+**Inés Trescolí Cerdà** · **Daniele Celino**
+
+*Hecho con código, creatividad y mucho sabor italiano.*
+
+</div>
